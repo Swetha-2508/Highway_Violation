@@ -1,0 +1,33 @@
+{
+  "model_path": "C:\\Users\\shwey_sklncrs\\OneDrive\\Desktop\\Project\\models\\visionguard_yolov8n.pt",
+  "base_weights": "yolov8n.pt",
+  "dataset": {
+    "source": "https://app.roboflow.com/sainaik-fkk3k/vehicles-qz09z7v5gy/1",
+    "workspace": "sainaik-fkk3k",
+    "project": "vehicles-qz09z7v5gy",
+    "version": 1,
+    "license": "CC BY 4.0",
+    "classes": [
+      "Bus",
+      "Jeepney",
+      "Motorcycle",
+      "Tricycle",
+      "Van",
+      "cars",
+      "truck"
+    ]
+  },
+  "training": {
+    "epochs": 3,
+    "imgsz": 320,
+    "batch": 16,
+    "device": "cpu",
+    "trained_at": "2026-11-27T07:36:52.599180+00:00"
+  },
+  "metrics": {
+    "map50": 0.9246457422572893,
+    "map50_95": 0.7249527369080268,
+    "precision": 0.8838242098271726,
+    "recall": 0.8637676864109416
+  }
+}
